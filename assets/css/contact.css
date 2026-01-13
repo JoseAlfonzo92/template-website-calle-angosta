@@ -1,0 +1,139 @@
+.contact-section {
+  font-family: var(--font-family);
+  padding: 6rem 2rem;
+  background-color: var(--white-color);
+  color: var(--dark-blue-color);
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.contact-header h2 {
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: var(--orange-color);
+  text-transform: uppercase;
+}
+
+.contact-header p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--light-blue-color);
+}
+
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.contact-item h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--orange-color);
+  margin-bottom: 1rem;
+}
+
+.contact-item p a {
+  color: var(--dark-blue-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-item p a:hover {
+  color: var(--orange-color);
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-links a {
+  color: var(--orange-color);
+  font-size: 1.6rem;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: var(--pink-color);
+}
+
+.map-container iframe {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  height: 350px; 
+}
+
+
+
+.faq-section {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.faq-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.faq-header h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--orange-color);
+}
+
+.faq-header p {
+  font-size: 1.1rem;
+  color: var(--dark-blue-color);
+}
+
+.faq-item {
+  border-bottom: 1px solid #ddd;
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: left;
+  padding: 1rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--dark-blue-color);
+}
+
+.faq-question i {
+  transition: transform 0.3s ease;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  padding: 0 1rem;
+}
+
+.faq-answer p {
+  margin: 1rem 0;
+  font-size: 1rem;
+  color: var(--dark-blue-color);
+}
+
+.faq-item.active .faq-answer {
+  max-height: 200px; 
+}
+
+.faq-item.active .faq-question i {
+  transform: rotate(180deg);
+}

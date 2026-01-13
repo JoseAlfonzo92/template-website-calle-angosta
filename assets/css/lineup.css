@@ -1,0 +1,275 @@
+.lineup-section {
+  font-family: var(--font-family);
+  padding: 6rem 2rem;
+  background-color: var(--white-color);
+  color: var(--dark-blue-color);
+}
+
+.lineup-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.lineup-header h2 {
+  font-size: 2.6rem;
+  font-weight: 900;
+  color: var(--orange-color);
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.lineup-header h2 i {
+  margin-right: 0.5rem;
+}
+
+.lineup-header p {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--light-blue-color);
+}
+
+
+
+
+
+.lineup-days {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.lineup-day {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+}
+
+.lineup-day:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.lineup-day h3 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--orange-color);
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.lineup-day h3 i {
+  margin-right: 0.5rem;
+}
+
+.artist-list {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.artist-card {
+  flex: 0 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 320px; 
+}
+
+.artist-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.artist-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.artist-card figcaption {
+  padding: 1rem;
+  text-align: center;
+}
+
+.artist-card h4 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--orange-color);
+  margin-bottom: 0.3rem;
+}
+
+.artist-card p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--light-blue-color);
+  margin-bottom: 0.8rem;
+}
+
+.artist-streams {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.artist-streams a {
+  color: var(--white-color);
+  font-size: 1.4rem;
+  transition: color 0.3s ease;
+}
+
+.artist-streams a:hover {
+  color: var(--orange-color);
+}
+
+@media (max-width: 768px) {
+  .artist-list {
+    overflow-x: auto;       
+    scroll-snap-type: x mandatory;
+    gap: 1.5rem;
+  }
+
+  .artist-list::-webkit-scrollbar {
+     display: none; 
+    
+    }
+  .artist-list {
+     -ms-overflow-style: none;
+      scrollbar-width: none; 
+    
+    }
+      
+
+  .artist-card {
+    max-width: 260px;
+    scroll-snap-align: start;
+  }
+
+  .artist-card img {
+    height: 280px;        
+  }
+}
+
+
+
+.schedule-section {
+  font-family: var(--font-family);
+  padding: 4rem 2rem;
+  background-color: #f4f4f4;
+  color: var(--dark-blue-color);
+}
+
+.schedule-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.schedule-header h2 {
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: var(--orange-color);
+  text-transform: uppercase;
+}
+
+.schedule-header p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--light-blue-color);
+}
+
+.schedule-days {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+
+@media (max-width: 768px) {
+  .schedule-days {
+    display: flex;
+    overflow-x: auto;
+    gap: 1rem;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 1rem;
+  }
+
+  .schedule-day {
+    flex: 0 0 85%; 
+    scroll-snap-align: start;
+  }
+
+  .schedule-days::-webkit-scrollbar {
+    display: none;
+  }
+  .schedule-days {
+    scrollbar-width: none;
+  }
+}
+
+.schedule-day h3 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--orange-color);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.schedule-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.schedule-list li {
+  margin: 0.6rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.schedule-list time {
+  font-weight: 700;
+  color: var(--orange-color);
+}
+
+.schedule-list .main-event {
+  background: #fff3e0;
+  border-left: 4px solid var(--orange-color);
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+.schedule-button {
+  display: inline-block;
+  margin: 2rem auto 0;
+  background: linear-gradient(90deg, var(--orange-color), var(--pink-color));
+  color: var(--white-color);
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.schedule-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 768px) {
+  .schedule-button {
+    display: block;
+    margin: 2rem auto; 
+    text-align: center;
+  }
+}
