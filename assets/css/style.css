@@ -176,7 +176,7 @@ header {
 
 main {
   font-family: var(--font-family);
-  background: url('../images/main-stage-calle-angosta.jpg') no-repeat center center/cover;
+  background: url('https://res.cloudinary.com/dolmulmgp/image/upload/v1768835408/main-stage-calle-angosta_oyewul.jpg') no-repeat center center/cover;
   color: var(--white-color);
   text-align: center;
   padding: 8rem 2rem 4rem;
@@ -249,6 +249,7 @@ main ul li {
 
 #lineup {
   font-family: var(--font-family);
+  margin-bottom: 4rem;
   padding: 3rem 2rem;
   background: var(--gradient-cool);
   color: var(--dark-blue-color);
@@ -270,7 +271,7 @@ main ul li {
 
 .lineup-category h3 {
   font-size: 2.6rem;
-  color: var(--orange-color);
+  color: var(--white-color);
   text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
   margin: 2rem 0 1rem;
 }
@@ -405,10 +406,12 @@ main ul li {
 
 #experiencia {
   font-family: var(--font-family);
-  padding: 3rem 12rem;
+  margin: 4rem 0;        
+  padding: 3rem 12rem;   
   background-color: var(--white-color);
   color: var(--dark-blue-color);
 }
+
 
 .experience-header h2 {
   font-size: 2.6rem;          
@@ -446,9 +449,12 @@ main ul li {
 .experience-card {
   display: flex;
   flex-direction: column;
-  height: 100%; 
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
 }
-
 
 .experience-card:hover {
   transform: translateY(-5px);
@@ -514,6 +520,7 @@ main ul li {
 
 #ubicacion {
   font-family: var(--font-family);
+  margin: 4rem 0;
   padding: 3rem 2rem;
   background-color: var(--white-color);
   color: var(--dark-blue-color);
@@ -569,7 +576,7 @@ main ul li {
 
 .info-card,
 .info-festival {
-  background: #f9f9f9;
+  background: var(--white-color);
   border-radius: 12px;
   padding: 2rem;              
   box-shadow: 0 4px 12px rgba(0,0,0,0.08);
@@ -637,6 +644,7 @@ main ul li {
 
 #entradas {
   font-family: var(--font-family);
+  margin-top: 4rem;
   padding: 3rem 12rem;
   background: var(--gradient-warm);
   color: var(--dark-blue-color);
@@ -804,6 +812,38 @@ main ul li {
   font-size: clamp(1rem, 2vw, 1.2rem); 
 }
 
+
+.ticket-warning {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: var(--gradient-warm); 
+  color: var(--white-color);
+  border: 2px solid var(--orange-color);
+  border-radius: 6px;
+  font-size: 1.2rem;
+  display: flex;
+  flex-direction: row; 
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-family: var(--font-family);
+}
+
+.ticket-warning i {
+  color: var(--dark-blue-color); 
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.ticket-warning a {
+  color: var(--dark-blue-color);
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+
+
+
 @media (max-width: 768px) {
   #entradas {
     padding: 3rem 2rem;
@@ -830,7 +870,31 @@ main ul li {
   .tickets-card {
     scrollbar-width: none;
   }
+
+
+   .ticket-warning {
+    flex-direction: column;   
+    align-items: center;      
+    text-align: center;       
+    font-size: 1rem;        
+    padding: 1rem 0.5rem;     
+  }
+
+  .ticket-warning i {
+    margin-top: 0;            
+    margin-bottom: 0.5rem;    
+    font-size: 1.8rem;        
+  }
+
+  .ticket-warning a {
+    display: inline-block;
+    margin-top: 0.25rem;
+  }
 }
+
+
+
+
 
 
 

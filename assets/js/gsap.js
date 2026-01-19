@@ -84,8 +84,3 @@ document.addEventListener("DOMContentLoaded", () => {
     ease: "power2.out"
   });
 });
-
-
-
-
-
